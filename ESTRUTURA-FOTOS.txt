@@ -1,0 +1,11 @@
+ASSETS — DESTINOS
+
+assets/logo.png                         Logotipo original
+assets/destinos-frota.jpg               Foto de abertura com os dois motorhomes
+assets/destinos-luna-exterior.jpg       Luna — foto exterior
+assets/destinos-oliva-exterior.jpg      Oliva — foto exterior
+assets/destinos-interior.jpg            Foto interna do motorhome
+assets/destinos-lifestyle.jpg           Foto lifestyle
+
+Pastas luna/, oliva/ e destinos/ reservadas para novas fotografias originais.
+A Serena não faz parte da frota exibida.
